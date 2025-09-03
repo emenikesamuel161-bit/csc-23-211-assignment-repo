@@ -1,8 +1,8 @@
 # Student Registration System
 
 ## Student Details
-- **Name:** Udoh Paul Christopher  
-- **Matric Number:** 23/CSC/243  
+- **Name:** Okoronkwo Emenike Inya  
+- **Matric Number:** 23/CSC/211  
 - **Course Code:** CSC 282  
 - **Assignment Title:** Student Registration System  
 
@@ -19,4 +19,4 @@
 ## ⚙️ Setup Instructions
 1. Clone this repository:  
    ```bash
-   git clone https://github.com/paulkristtover-boop/csc-23-243-assignment-repo.git
+   git clone https://github.com/emenikesamuel161-bit/csc-23-211-assignment-repo.git

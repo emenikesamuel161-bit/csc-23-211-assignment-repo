@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: 127.0.0.1:3306
--- Generation Time: Sep 02, 2025 at 08:41 PM
+-- Generation Time: Sep 03, 2025 at 09:50 PM
 -- Server version: 10.4.32-MariaDB
 -- PHP Version: 8.2.12
 
@@ -40,9 +40,9 @@ CREATE TABLE `students` (
 --
 
 INSERT INTO `students` (`id`, `fullname`, `email`, `department`, `matric`) VALUES
-(1, 'Paul christopher', 'paulkristtover@csc.com', 'Computer Science', '23/CSC/243'),
-(2, 'Maurice William', 'mauricewilliam@csc.com', 'History', '23/HIS/175'),
-(3, 'Charles Babbage', 'babbagecharles@csc.com', 'Economics', '542/ECON/004');
+(1, 'Okoronkwo Emenike', 'okoronkwoemenike@csc.com', 'Computer Science', '23/CSC/211'),
+(2, 'Charles Babbage', 'babbagecharles@csc.com', 'Edu Physics', '22/EDU/001'),
+(3, 'Alice Rawlings', 'Alicerawlings@csc.com', 'Software Engineering', '23/SEN/003');
 
 --
 -- Indexes for dumped tables
@@ -62,7 +62,7 @@ ALTER TABLE `students`
 -- AUTO_INCREMENT for table `students`
 --
 ALTER TABLE `students`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=10;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=11;
 COMMIT;
 
 /*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
